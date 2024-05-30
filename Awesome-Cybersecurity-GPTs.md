@@ -271,3 +271,5 @@ Defender for Endpoint Guardian: To assist individuals seeking to learn about or 
 [RedTeamGPT](https://chat.openai.com/g/g-j8ldT0QAO-redteamgpt): Advanced guide in red teaming, pentest, attack and cybersecurity.
 
 [DFIR-GPT](https://chat.openai.com/g/g-11Pfha6Uq-dfir-gpt): A GPT Agent that tries to provide Digital Forensics and Incident Response (DFIR) technical advice and guidance.
+
+Original content: https://github.com/fr0gger/Awesome-GPT-Agents
