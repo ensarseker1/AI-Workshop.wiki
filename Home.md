@@ -4,6 +4,8 @@ Welcome to the AI-Workshop wiki!
 
 This comprehensive course provides an in-depth exploration of artificial intelligence in the cybersecurity sector, blending essential theoretical knowledge with hands-on practical applications. Aimed at cybersecurity professionals, IT managers, CISOs, and tech enthusiasts, this training is your gateway to leveraging AI for enhanced security protocols.
 
+**About the Speaker:** www.ensarseker.net
+
 **Module 1: Introduction to AI in Cybersecurity**
 * Definitions and Fundamentals: Understand the foundational concepts of AI, focusing on how these technologies impact cybersecurity.
 * Overview of Models: Learn about different Large Language Models (LLMs) like GPT and BERT, their functionalities, and their applications in security contexts.
@@ -45,6 +47,6 @@ This comprehensive course provides an in-depth exploration of artificial intelli
 
 **Why Enroll in This Course?**
 
-Beyond gaining cutting-edge knowledge and skills, participants will engage in lively discussions, tackle practical exercises, and upon successful completion of the workshop exam, receive a certification from SOCRadar.
+Beyond gaining cutting-edge knowledge and skills, participants will engage in lively discussions, tackle practical exercises, and, upon successful completion of the workshop exam, receive a certification from SOCRadar.
 
 This course is an investment in your future. In the digital age, where AI-driven threats and opportunities grow exponentially, being equipped with the right knowledge and tools isn’t just an advantage—it’s a necessity.
