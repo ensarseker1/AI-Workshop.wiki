@@ -1,43 +1,39 @@
 # AI-Powered Automation and Assistance Tools
 
-**AutoGPT:** https://github.com/Significant-Gravitas/AutoGPT 
+[AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) 
 
 * Description: Auto-GPT is an AI agent that leverages LLMs to autonomously achieve goals by breaking them down into sub-tasks, using the internet, and other tools in a loop.
 * Relation to LLMs: Uses LLMs for understanding and generating text to automate task completion.
 
-**BabyAGI:** https://github.com/yoheinakajima/babyagi
+[BabyAGI](https://github.com/yoheinakajima/babyagi)
 
 * Description: An AI-powered task management system that uses OpenAI and vector databases like Chroma or Weaviate to create, prioritize, and execute tasks.
 * Relation to LLMs: Utilizes OpenAI's NLP capabilities to create and manage tasks based on objectives and results.
 
-**Aider:** https://github.com/paul-gauthier/aider
+[Aider](https://github.com/paul-gauthier/aider)
 
 * Description: A command-line tool that pairs with LLMs to help with coding tasks, directly editing code in local git repositories and committing changes with meaningful messages.
 * Relation to LLMs: Employs LLMs to assist in writing and modifying code, enhancing the developer's productivity.
 
-**GPTEngineer** https://github.com/gpt-engineer-org/gpt-engineer
+[GPTEngineer](https://github.com/gpt-engineer-org/gpt-engineer)
 
 * Description: An AI tool that builds software based on user specifications, asking for clarifications when needed and constructing the desired product.
 * Relation to LLMs: Uses LLMs to interpret user instructions and generate the corresponding code or software components.
 
-**Open Interpreter** https://github.com/OpenInterpreter/01
+[Open Interpreter](https://github.com/OpenInterpreter/01)
 
 * Description: An open-source language model computer that allows users to interact with and utilize LLMs for various tasks.
 * Relation to LLMs: Provides a platform for using LLMs to interpret and execute commands or tasks specified by the user.
 
-**GPT4all:** https://github.com/nomic-ai/gpt4all
-
-* Description: A free-to-use, locally running, privacy-aware chatbot. No GPU or internet required.
-* Relation to LLMs: run open-source LLMs anywhere
-* Prompt Generations: https://huggingface.co/datasets/nomic-ai/gpt4all-j-prompt-generations
-
 # LLM Settings
 
-**Adding Credit to OpenAI:** https://platform.openai.com/settings/organization/billing/overview
+## OpenAI Playground
 
-**Creating API Keys:** https://platform.openai.com/api-keys
+* [Adding Credit to OpenAI](https://platform.openai.com/settings/organization/billing/overview)
 
-**OpenAI Playground:** https://platform.openai.com/playground/chat?models=gpt-3.5-turbo-16k
+* [Creating API Keys](https://platform.openai.com/api-keys)
+
+* [OpenAI Playground](https://platform.openai.com/playground/chat?models=gpt-3.5-turbo-16k)
 
 This tool allows users to interact with OpenAI's language models by entering prompts and receiving responses. Here are some key features and functionalities of this platform:
 
@@ -59,8 +55,18 @@ This platform is used to experiment with and fine-tune the parameters to get the
 * **gpt-3.5-turbo-0125**: Released or updated in January 2023.
 * **gpt-3.5-turbo**: The base version of GPT-3.5-turbo without specific version or context length designations.
 
+## GPT4all
+
+A free-to-use, locally running, privacy-aware chatbot. No GPU or internet required. Run open-source LLMs anywhere
+
+* [GPT4all](https://github.com/nomic-ai/gpt4all)
+
+* [Prompt Generations](https://huggingface.co/datasets/nomic-ai/gpt4all-j-prompt-generations)
+
 # Datasets
-* **Kaggle:** https://www.kaggle.com/datasets
-* **Hugging Face:** https://huggingface.co/datasets
+
+* [Kaggle ](https://www.kaggle.com/datasets)
+
+* [Hugging Face](https://huggingface.co/datasets)
 
 
