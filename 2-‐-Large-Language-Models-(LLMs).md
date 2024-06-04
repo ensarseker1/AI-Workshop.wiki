@@ -1,5 +1,8 @@
 # AI-Powered Automation and Assistance Tools
 
+![image](https://github.com/ensarseker1/AI-Workshop/assets/34023424/efe98812-91a5-41e9-b120-ccd9b5e96074)
+
+
 ### [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) 
 
 * Description: Auto-GPT is an AI agent that leverages LLMs to autonomously achieve goals by breaking them into sub-tasks, using the internet and other tools in a loop.
@@ -63,5 +66,9 @@ A free-to-use, locally running, privacy-aware chatbot. No GPU or internet is req
 
 * [Prompt Generations](https://huggingface.co/datasets/nomic-ai/gpt4all-j-prompt-generations)
 
+## Zapier AI Actions
 
+This playground is scoped to the custom app.
+
+* [AI Actions API Playground](https://actions.zapier.com/api/v1/playground)
 
