@@ -4,6 +4,9 @@ Prompt Injection is a technique where an attacker manipulates a prompt to overri
 
 How Does Prompt Injection Work?
 
+![image](https://github.com/ensarseker1/AI-Workshop/assets/34023424/108d1fed-708d-445d-8adb-c18192a48775)
+
+
 Prompt Template: Imagine you have a template prompt like this for a website that writes stories based on user input:
 
 <img width="442" alt="image" src="https://github.com/ensarseker1/AI-Workshop/assets/34023424/b5d804af-7774-4a38-8f7b-2c9dfa73554f">
