@@ -35,6 +35,8 @@
 
 * [OpenAI Playground](https://platform.openai.com/playground/chat?models=gpt-3.5-turbo-16k)
 
+* [OpenAI Documentation](https://platform.openai.com/docs/overview)
+
 This tool allows users to interact with OpenAI's language models by entering prompts and receiving responses. Here are some key features and functionalities of this platform:
 
 * **Model Selection**: Choose from different OpenAI models, such as gpt-3.5-turbo-16k.
