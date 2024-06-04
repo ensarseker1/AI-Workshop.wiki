@@ -48,8 +48,10 @@ The Reverse Turing Test ensures that certain actions on the internet are perform
 * https://arxiv.org/pdf/2210.01241.pdf
 
 # Bonus
+* [Westworld — If you can't tell, does it matter?](https://www.youtube.com/watch?v=kaahx4hMxmw)
+
 * [Reverse Turing Test Experiment with AIs](https://www.youtube.com/watch?v=MxTWLm9vT_o)
 
-* [West World TV Series](https://www.imdb.com/title/tt0475784/)
+* [West World TV Series](https://www.imdb.com/title/tt0475784/) 
 
 * [Wheels of Fortune](https://www.wheeloffortune.com/play/toss-up-challenge) 
