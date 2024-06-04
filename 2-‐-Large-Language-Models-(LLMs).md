@@ -65,10 +65,5 @@ A free-to-use, locally running, privacy-aware chatbot. No GPU or internet requir
 
 * [Prompt Generations](https://huggingface.co/datasets/nomic-ai/gpt4all-j-prompt-generations)
 
-# Datasets
-
-* [Kaggle ](https://www.kaggle.com/datasets)
-
-* [Hugging Face](https://huggingface.co/datasets)
 
 
