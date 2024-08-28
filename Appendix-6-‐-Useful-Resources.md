@@ -1,0 +1,9 @@
+* https://arxiv.org/abs/1706.03762
+* https://arxiv.org/abs/2005.14165
+* https://arxiv.org/abs/2305.07759
+* https://arxiv.org/abs/2408.00114
+* https://cloud.google.com/blog/products/identity-security/experimenting-with-gemini-1-5-pro-and-vulnerability-detection/
+* https://cloud.google.com/blog/topics/threat-intelligence/gemini-for-malware-analysis
+* https://www.youtube.com/@aiDotEngineer/videos
+* https://www.youtube.com/watch?v=kCc8FmEb1nY
+* https://learn.deeplearning.ai/courses/ai-python-for-beginners/lesson/1/introduction
